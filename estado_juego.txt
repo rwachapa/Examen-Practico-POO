@@ -1,0 +1,5 @@
+=== ESTADO DEL BUSCAMINAS ===
+Tamaño: 10x10
+Minas totales: 10
+Juego en curso: Sí
+Fecha: 2026-11-27T13:31:07.368657600
